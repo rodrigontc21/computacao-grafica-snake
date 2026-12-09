@@ -1,0 +1,24 @@
+# Arquivos gerados na compilacao
+*.exe
+*.o
+*.dll
+
+# Zips de entrega
+*.zip
+
+# Editores
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Code::Blocks
+bin/
+obj/
+*.depend
+*.layout
+
+# Recorde salvo pelo jogo
+recorde.txt
